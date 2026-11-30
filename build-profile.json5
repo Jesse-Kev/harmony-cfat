@@ -1,0 +1,44 @@
+{
+  "app": {
+    // 签名一律走 signature/ 下的本地证书（10 年有效、不依赖华为账号，供测试部分发使用）
+    // 签名与部署：bash signature/run.sh        分发打包：bash signature/make-kit.sh
+    // 华为自动签名配置备份在 build-profile.json5.bak-deveco-autosign（仅开发调试用，14 天过期）
+    "signingConfigs": [],
+    "products": [
+      {
+        "name": "default",
+        "targetSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "6.1.0(23)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

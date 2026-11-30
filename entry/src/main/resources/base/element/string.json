@@ -1,0 +1,212 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "CFAT"
+    },
+    {
+      "name": "welcome_button",
+      "value": "点击欢迎"
+    },
+    {
+      "name": "cfat_title",
+      "value": "CFAT"
+    },
+    {
+      "name": "ui_preview",
+      "value": "综合功能测试"
+    },
+    {
+      "name": "sent_count",
+      "value": "已发送次数：0"
+    },
+    {
+      "name": "delay_label",
+      "value": "间隔 --"
+    },
+    {
+      "name": "success_zero",
+      "value": "成功：0"
+    },
+    {
+      "name": "fail_zero",
+      "value": "失败：0"
+    },
+    {
+      "name": "test_network",
+      "value": "网络监测"
+    },
+    {
+      "name": "test_baseband",
+      "value": "基带读取"
+    },
+    {
+      "name": "test_bluetooth",
+      "value": "BT连接"
+    },
+    {
+      "name": "test_gps",
+      "value": "GPS定位"
+    },
+    {
+      "name": "test_cpcomm",
+      "value": "CPCommServer"
+    },
+    {
+      "name": "network_targets",
+      "value": "网络目标"
+    },
+    {
+      "name": "net_baidu",
+      "value": "百度"
+    },
+    {
+      "name": "net_10086",
+      "value": "10086"
+    },
+    {
+      "name": "net_google_dns",
+      "value": "谷歌DNS"
+    },
+    {
+      "name": "camera_title",
+      "value": "摄像头预览"
+    },
+    {
+      "name": "camera_preview_note",
+      "value": "画面待接入"
+    },
+    {
+      "name": "camera_waiting",
+      "value": "等待画面"
+    },
+    {
+      "name": "camera_front",
+      "value": "前摄像头"
+    },
+    {
+      "name": "camera_rear",
+      "value": "后摄像头"
+    },
+    {
+      "name": "camera_left",
+      "value": "左摄像头"
+    },
+    {
+      "name": "camera_right",
+      "value": "右摄像头"
+    },
+    {
+      "name": "resolution",
+      "value": "分辨率"
+    },
+    {
+      "name": "resolution_1080p",
+      "value": "1080p"
+    },
+    {
+      "name": "resolution_720p",
+      "value": "720p"
+    },
+    {
+      "name": "can_id",
+      "value": "CAN ID: 0x"
+    },
+    {
+      "name": "serving_cell_button",
+      "value": "驻网信息"
+    },
+    {
+      "name": "serving_cell_waiting",
+      "value": "等待获取..."
+    },
+    {
+      "name": "option_grab_log",
+      "value": "自动抓log"
+    },
+    {
+      "name": "option_restart",
+      "value": "自动重启"
+    },
+    {
+      "name": "option_ignore_failure",
+      "value": "忽略失败"
+    },
+    {
+      "name": "option_alert_sound",
+      "value": "报警声音"
+    },
+    {
+      "name": "clear_history",
+      "value": "清除累计历史"
+    },
+    {
+      "name": "network_settings",
+      "value": "网络监测设置"
+    },
+    {
+      "name": "wifi_gateway",
+      "value": "WIFI网关地址"
+    },
+    {
+      "name": "ip_hint",
+      "value": "输入IP地址"
+    },
+    {
+      "name": "base_delay",
+      "value": "基础延时"
+    },
+    {
+      "name": "seconds",
+      "value": "秒"
+    },
+    {
+      "name": "info_waiting",
+      "value": "等待获取基带信息..."
+    },
+    {
+      "name": "bluetooth_disconnected",
+      "value": "当前未连接"
+    },
+    {
+      "name": "gps_waiting",
+      "value": "等待定位信息..."
+    },
+    {
+      "name": "cpcomm_unconfigured",
+      "value": "当前未配置跨进程服务"
+    },
+    {
+      "name": "confirm",
+      "value": "确定"
+    },
+    {
+      "name": "close",
+      "value": "关闭"
+    },
+    {
+      "name": "open_harmony",
+      "value": "OpenHarmony"
+    },
+    {
+      "name": "can_settings",
+      "value": "CAN ID 设置"
+    },
+    {
+      "name": "can_id_hint",
+      "value": "输入十六进制 ID"
+    },
+    {
+      "name": "last_failure",
+      "value": "上次失败："
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "page_background",
+      "value": "#F8FAFC"
+    },
+    {
+      "name": "surface",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#1F2937"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#64748B"
+    },
+    {
+      "name": "border",
+      "value": "#D3D3D3"
+    },
+    {
+      "name": "accent",
+      "value": "#DD5A93"
+    },
+    {
+      "name": "success",
+      "value": "#AA32A4"
+    },
+    {
+      "name": "failure",
+      "value": "#E53935"
+    },
+    {
+      "name": "pink_fill",
+      "value": "#FFC0CB"
+    },
+    {
+      "name": "pink_soft",
+      "value": "#FFF1F5"
+    },
+    {
+      "name": "pink_border",
+      "value": "#F555DC"
+    },
+    {
+      "name": "camera_background",
+      "value": "#20242D"
+    },
+    {
+      "name": "camera_text",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "camera_muted",
+      "value": "#AAB2BF"
+    },
+    {
+      "name": "dialog_scrim",
+      "value": "#80000000"
+    }
+  ]
+}

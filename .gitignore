@@ -1,0 +1,21 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+
+# 分发包与打包产物
+/dist/
+
+# 日志 / 崩溃转储 / 备份
+*.log
+hs_err_pid*
+replay_pid*
+*.bak-*
